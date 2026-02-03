@@ -1,0 +1,35 @@
+ticket_id,text,label
+T-001,VPN keeps disconnecting every 10 minutes on Windows 11 after latest update,network
+T-002,Password reset link is expired and user cannot login to the portal,auth
+T-003,"Email delivery delayed, outbound messages queued for hours",messaging
+T-004,"Cannot install printer driver, installer fails with error code 1603",device
+T-005,"MFA prompt never arrives on mobile app, user stuck at login",auth
+T-006,"WiFi signal drops in meeting rooms, access point reboot helps temporarily",network
+T-007,"Outlook search not returning results, index seems corrupted",messaging
+T-008,"Laptop battery drains fast after BIOS update, power settings unchanged",device
+T-009,"Portal shows 500 error when submitting form, happened after deployment",app
+T-010,"API requests timing out, latency spike observed in last hour",app
+T-011,"User cannot access shared drive, permission denied though in correct group",auth
+T-012,"Teams calls have choppy audio, jitter high on corporate network",network
+T-013,Push notifications not working on Android for the app,app
+T-014,"Mailbox is full and cannot receive emails, auto-archive not running",messaging
+T-015,"Bluetooth mouse not pairing after restart, device shows as unknown",device
+T-016,VPN disconnects when switching networks on laptop,network
+T-017,Password change page throws server error,auth
+T-018,Email attachments fail to upload in Outlook web,messaging
+T-019,Printer prints blank pages after driver update,device
+T-020,App crashes immediately after login,app
+T-021,WiFi very slow during peak office hours,network
+T-022,Account locked after too many failed login attempts,auth
+T-023,Mailbox search extremely slow for large folders,messaging
+T-024,Laptop overheating and shuts down randomly,device
+T-025,App freezes when exporting large reports,app
+T-026,VPN client fails to connect after OS update,network
+T-027,Reset password email never arrives,auth
+T-028,Emails to external domains are bouncing back,messaging
+T-029,USB keyboard not recognized after reboot,device
+T-030,Mobile app very slow when loading dashboard,app
+T-031,Teams meeting video lagging on corporate network,network
+T-032,Cannot login due to multi-factor authentication issue,auth
+T-033,Printer driver fails to install on Windows 11,device
+T-034,App crashes when exporting PDF reports,app
